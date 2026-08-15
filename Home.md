@@ -30,4 +30,6 @@ The platform offers powerful transaction reporting tools:
 ## Table of Contents
 Explore the sidebar to dive deeper into the technical implementation:
 - [Architecture & Design Decisions](Architecture.md)
+- [Security & Authentication Model](Security-Model.md)
+- [Database Schema](Database-Schema.md)
 - [Installation Guide](Installation.md)
